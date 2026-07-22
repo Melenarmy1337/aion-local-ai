@@ -1,0 +1,1109 @@
+﻿[
+    {
+        "id":  "ds01",
+        "category":  "deepseek",
+        "title":  "DeepSeek R1 GitHub",
+        "url":  "https://github.com/deepseek-ai/DeepSeek-R1",
+        "local_path":  "_research/downloaded_sources/deepseek/ds01_DeepSeek_R1_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ds02",
+        "category":  "deepseek",
+        "title":  "DeepSeek R1 Paper",
+        "url":  "https://huggingface.co/papers/2501.12948",
+        "local_path":  "_research/downloaded_sources/deepseek/ds02_DeepSeek_R1_Paper.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ds03",
+        "category":  "deepseek",
+        "title":  "DeepSeek V3 GitHub",
+        "url":  "https://github.com/deepseek-ai/DeepSeek-V3",
+        "local_path":  "_research/downloaded_sources/deepseek/ds03_DeepSeek_V3_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ds04",
+        "category":  "deepseek",
+        "title":  "DeepSeek V3 Paper",
+        "url":  "https://huggingface.co/papers/2412.19437",
+        "local_path":  "_research/downloaded_sources/deepseek/ds04_DeepSeek_V3_Paper.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ds05",
+        "category":  "deepseek",
+        "title":  "DeepSeek V2 GitHub",
+        "url":  "https://github.com/deepseek-ai/DeepSeek-V2",
+        "local_path":  "_research/downloaded_sources/deepseek/ds05_DeepSeek_V2_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ds06",
+        "category":  "deepseek",
+        "title":  "DeepSeek V2 Paper",
+        "url":  "https://huggingface.co/papers/2405.04434",
+        "local_path":  "_research/downloaded_sources/deepseek/ds06_DeepSeek_V2_Paper.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ds07",
+        "category":  "deepseek",
+        "title":  "DeepSeek Coder GitHub",
+        "url":  "https://github.com/deepseek-ai/DeepSeek-Coder",
+        "local_path":  "_research/downloaded_sources/deepseek/ds07_DeepSeek_Coder_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ds08",
+        "category":  "deepseek",
+        "title":  "DeepSeek Coder Paper",
+        "url":  "https://huggingface.co/papers/2401.14196",
+        "local_path":  "_research/downloaded_sources/deepseek/ds08_DeepSeek_Coder_Paper.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ds09",
+        "category":  "deepseek",
+        "title":  "DeepSeek Coder V2 GitHub",
+        "url":  "https://github.com/deepseek-ai/DeepSeek-Coder-V2",
+        "local_path":  "_research/downloaded_sources/deepseek/ds09_DeepSeek_Coder_V2_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ds10",
+        "category":  "deepseek",
+        "title":  "DeepSeek MoE GitHub",
+        "url":  "https://github.com/deepseek-ai/DeepSeek-MoE",
+        "local_path":  "_research/downloaded_sources/deepseek/ds10_DeepSeek_MoE_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ds11",
+        "category":  "deepseek",
+        "title":  "DeepSeek MoE Paper",
+        "url":  "https://huggingface.co/papers/2401.06066",
+        "local_path":  "_research/downloaded_sources/deepseek/ds11_DeepSeek_MoE_Paper.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ds12",
+        "category":  "deepseek",
+        "title":  "DeepSeek LLM Paper",
+        "url":  "https://huggingface.co/papers/2401.02954",
+        "local_path":  "_research/downloaded_sources/deepseek/ds12_DeepSeek_LLM_Paper.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ds13",
+        "category":  "deepseek",
+        "title":  "DeepSeek API Docs",
+        "url":  "https://api-docs.deepseek.com/api/deepseek-api",
+        "local_path":  "_research/downloaded_sources/deepseek/ds13_DeepSeek_API_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai01",
+        "category":  "ai_python",
+        "title":  "PyTorch Get Started Locally",
+        "url":  "https://pytorch.org/get-started/locally/",
+        "local_path":  "_research/downloaded_sources/ai_python/ai01_PyTorch_Get_Started_Locally.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai02",
+        "category":  "ai_python",
+        "title":  "PyTorch Documentation",
+        "url":  "https://docs.pytorch.org/docs/stable/index.html",
+        "local_path":  "_research/downloaded_sources/ai_python/ai02_PyTorch_Documentation.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai03",
+        "category":  "ai_python",
+        "title":  "PyTorch CUDA Semantics",
+        "url":  "https://docs.pytorch.org/docs/main/notes/cuda.html",
+        "local_path":  "_research/downloaded_sources/ai_python/ai03_PyTorch_CUDA_Semantics.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai04",
+        "category":  "ai_python",
+        "title":  "PyTorch AMP",
+        "url":  "https://docs.pytorch.org/docs/stable/amp.html",
+        "local_path":  "_research/downloaded_sources/ai_python/ai04_PyTorch_AMP.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai05",
+        "category":  "ai_python",
+        "title":  "PyTorch AMP Examples",
+        "url":  "https://docs.pytorch.org/docs/2.9/notes/amp_examples.html",
+        "local_path":  "_research/downloaded_sources/ai_python/ai05_PyTorch_AMP_Examples.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai06",
+        "category":  "ai_python",
+        "title":  "PyTorch DDP Tutorial",
+        "url":  "https://docs.pytorch.org/tutorials/intermediate/ddp_tutorial.html",
+        "local_path":  "_research/downloaded_sources/ai_python/ai06_PyTorch_DDP_Tutorial.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai07",
+        "category":  "ai_python",
+        "title":  "PyTorch DDP Theory",
+        "url":  "https://docs.pytorch.org/tutorials/beginner/ddp_series_theory.html",
+        "local_path":  "_research/downloaded_sources/ai_python/ai07_PyTorch_DDP_Theory.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai08",
+        "category":  "ai_python",
+        "title":  "PyTorch torch.compile Tutorial",
+        "url":  "https://docs.pytorch.org/tutorials/intermediate/torch_compile_tutorial.html",
+        "local_path":  "_research/downloaded_sources/ai_python/ai08_PyTorch_torch.compile_Tutorial.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai09",
+        "category":  "ai_python",
+        "title":  "PyTorch torch.compile API",
+        "url":  "https://docs.pytorch.org/docs/stable/generated/torch.compile.html",
+        "local_path":  "_research/downloaded_sources/ai_python/ai09_PyTorch_torch.compile_API.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai10",
+        "category":  "ai_python",
+        "title":  "PyTorch MultiheadAttention",
+        "url":  "https://docs.pytorch.org/docs/stable/generated/torch.nn.MultiheadAttention.html",
+        "local_path":  "_research/downloaded_sources/ai_python/ai10_PyTorch_MultiheadAttention.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai11",
+        "category":  "ai_python",
+        "title":  "PyTorch Transformer",
+        "url":  "https://docs.pytorch.org/docs/stable/generated/torch.nn.Transformer.html",
+        "local_path":  "_research/downloaded_sources/ai_python/ai11_PyTorch_Transformer.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai12",
+        "category":  "ai_python",
+        "title":  "PyTorch AdamW",
+        "url":  "https://docs.pytorch.org/docs/stable/generated/torch.optim.AdamW.html",
+        "local_path":  "_research/downloaded_sources/ai_python/ai12_PyTorch_AdamW.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai13",
+        "category":  "ai_python",
+        "title":  "PyTorch Data Loading",
+        "url":  "https://docs.pytorch.org/docs/stable/data.html",
+        "local_path":  "_research/downloaded_sources/ai_python/ai13_PyTorch_Data_Loading.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai14",
+        "category":  "ai_python",
+        "title":  "PyTorch Optimization Tutorial",
+        "url":  "https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html",
+        "local_path":  "_research/downloaded_sources/ai_python/ai14_PyTorch_Optimization_Tutorial.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai15",
+        "category":  "ai_python",
+        "title":  "PyTorch Profiler Tutorial",
+        "url":  "https://pytorch.org/tutorials/beginner/profiler.html",
+        "local_path":  "_research/downloaded_sources/ai_python/ai15_PyTorch_Profiler_Tutorial.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai16",
+        "category":  "ai_python",
+        "title":  "Hugging Face Causal LM",
+        "url":  "https://huggingface.co/docs/transformers/main/tasks/language_modeling",
+        "local_path":  "_research/downloaded_sources/ai_python/ai16_Hugging_Face_Causal_LM.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai17",
+        "category":  "ai_python",
+        "title":  "HF Course Train Causal LM From Scratch",
+        "url":  "https://huggingface.co/course/chapter7/6",
+        "local_path":  "_research/downloaded_sources/ai_python/ai17_HF_Course_Train_Causal_LM_From_Scratch.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai18",
+        "category":  "ai_python",
+        "title":  "Transformers Generation Strategies",
+        "url":  "https://huggingface.co/docs/transformers/main/en/generation_strategies",
+        "local_path":  "_research/downloaded_sources/ai_python/ai18_Transformers_Generation_Strategies.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai19",
+        "category":  "ai_python",
+        "title":  "Transformers Trainer",
+        "url":  "https://huggingface.co/docs/transformers/main_classes/trainer",
+        "local_path":  "_research/downloaded_sources/ai_python/ai19_Transformers_Trainer.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai20",
+        "category":  "ai_python",
+        "title":  "Transformers Training Arguments",
+        "url":  "https://huggingface.co/docs/transformers/main_classes/trainer#transformers.TrainingArguments",
+        "local_path":  "_research/downloaded_sources/ai_python/ai20_Transformers_Training_Arguments.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai21",
+        "category":  "ai_python",
+        "title":  "HF Datasets Streaming",
+        "url":  "https://huggingface.co/docs/datasets/en/stream",
+        "local_path":  "_research/downloaded_sources/ai_python/ai21_HF_Datasets_Streaming.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai22",
+        "category":  "ai_python",
+        "title":  "HF Datasets Loading",
+        "url":  "https://huggingface.co/docs/datasets/en/loading",
+        "local_path":  "_research/downloaded_sources/ai_python/ai22_HF_Datasets_Loading.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai23",
+        "category":  "ai_python",
+        "title":  "HF Tokenizers Quicktour",
+        "url":  "https://huggingface.co/docs/tokenizers/quicktour",
+        "local_path":  "_research/downloaded_sources/ai_python/ai23_HF_Tokenizers_Quicktour.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai24",
+        "category":  "ai_python",
+        "title":  "HF Tokenizers Trainers",
+        "url":  "https://huggingface.co/docs/tokenizers/v0.22.2/api/trainers",
+        "local_path":  "_research/downloaded_sources/ai_python/ai24_HF_Tokenizers_Trainers.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai25",
+        "category":  "ai_python",
+        "title":  "HF Accelerate Quicktour",
+        "url":  "https://huggingface.co/docs/accelerate/basic_tutorials/install",
+        "local_path":  "_research/downloaded_sources/ai_python/ai25_HF_Accelerate_Quicktour.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai26",
+        "category":  "ai_python",
+        "title":  "HF PEFT LoRA",
+        "url":  "https://huggingface.co/docs/peft/main/en/conceptual_guides/lora",
+        "local_path":  "_research/downloaded_sources/ai_python/ai26_HF_PEFT_LoRA.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai27",
+        "category":  "ai_python",
+        "title":  "HF TRL GRPO Trainer",
+        "url":  "https://huggingface.co/docs/trl/main/en/grpo_trainer",
+        "local_path":  "_research/downloaded_sources/ai_python/ai27_HF_TRL_GRPO_Trainer.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai28",
+        "category":  "ai_python",
+        "title":  "HF Evaluate",
+        "url":  "https://huggingface.co/docs/evaluate/index",
+        "local_path":  "_research/downloaded_sources/ai_python/ai28_HF_Evaluate.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai29",
+        "category":  "ai_python",
+        "title":  "Safetensors",
+        "url":  "https://huggingface.co/docs/safetensors/index",
+        "local_path":  "_research/downloaded_sources/ai_python/ai29_Safetensors.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai30",
+        "category":  "ai_python",
+        "title":  "vLLM Docs",
+        "url":  "https://docs.vllm.ai/en/latest/",
+        "local_path":  "_research/downloaded_sources/ai_python/ai30_vLLM_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai31",
+        "category":  "ai_python",
+        "title":  "llama.cpp GitHub",
+        "url":  "https://github.com/ggerganov/llama.cpp",
+        "local_path":  "_research/downloaded_sources/ai_python/ai31_llama.cpp_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai32",
+        "category":  "ai_python",
+        "title":  "bitsandbytes Docs",
+        "url":  "https://huggingface.co/docs/bitsandbytes/index",
+        "local_path":  "_research/downloaded_sources/ai_python/ai32_bitsandbytes_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai33",
+        "category":  "ai_python",
+        "title":  "TensorBoard PyTorch Tutorial",
+        "url":  "https://pytorch.org/tutorials/recipes/recipes/tensorboard_with_pytorch.html",
+        "local_path":  "_research/downloaded_sources/ai_python/ai33_TensorBoard_PyTorch_Tutorial.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai34",
+        "category":  "ai_python",
+        "title":  "Attention Is All You Need",
+        "url":  "https://arxiv.org/abs/1706.03762",
+        "local_path":  "_research/downloaded_sources/ai_python/ai34_Attention_Is_All_You_Need.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai35",
+        "category":  "ai_python",
+        "title":  "Language Models are Unsupervised Multitask Learners GPT-2",
+        "url":  "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf",
+        "local_path":  "_research/downloaded_sources/ai_python/ai35_Language_Models_are_Unsupervised_Multitask_Learners_GPT-2.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai36",
+        "category":  "ai_python",
+        "title":  "Language Models are Few-Shot Learners GPT-3",
+        "url":  "https://arxiv.org/abs/2005.14165",
+        "local_path":  "_research/downloaded_sources/ai_python/ai36_Language_Models_are_Few-Shot_Learners_GPT-3.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai37",
+        "category":  "ai_python",
+        "title":  "Training Compute-Optimal Large Language Models",
+        "url":  "https://arxiv.org/abs/2203.15556",
+        "local_path":  "_research/downloaded_sources/ai_python/ai37_Training_Compute-Optimal_Large_Language_Models.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai38",
+        "category":  "ai_python",
+        "title":  "Scaling Laws for Neural Language Models",
+        "url":  "https://arxiv.org/abs/2001.08361",
+        "local_path":  "_research/downloaded_sources/ai_python/ai38_Scaling_Laws_for_Neural_Language_Models.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai39",
+        "category":  "ai_python",
+        "title":  "SentencePiece Paper",
+        "url":  "https://arxiv.org/abs/1808.06226",
+        "local_path":  "_research/downloaded_sources/ai_python/ai39_SentencePiece_Paper.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai40",
+        "category":  "ai_python",
+        "title":  "Neural Machine Translation of Rare Words with Subword Units",
+        "url":  "https://arxiv.org/abs/1508.07909",
+        "local_path":  "_research/downloaded_sources/ai_python/ai40_Neural_Machine_Translation_of_Rare_Words_with_Subword_Units.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai41",
+        "category":  "ai_python",
+        "title":  "AdamW Decoupled Weight Decay",
+        "url":  "https://arxiv.org/abs/1711.05101",
+        "local_path":  "_research/downloaded_sources/ai_python/ai41_AdamW_Decoupled_Weight_Decay.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai42",
+        "category":  "ai_python",
+        "title":  "Layer Normalization",
+        "url":  "https://arxiv.org/abs/1607.06450",
+        "local_path":  "_research/downloaded_sources/ai_python/ai42_Layer_Normalization.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai43",
+        "category":  "ai_python",
+        "title":  "LoRA Paper",
+        "url":  "https://arxiv.org/abs/2106.09685",
+        "local_path":  "_research/downloaded_sources/ai_python/ai43_LoRA_Paper.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai44",
+        "category":  "ai_python",
+        "title":  "FlashAttention",
+        "url":  "https://arxiv.org/abs/2205.14135",
+        "local_path":  "_research/downloaded_sources/ai_python/ai44_FlashAttention.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai45",
+        "category":  "ai_python",
+        "title":  "FlashAttention-2",
+        "url":  "https://arxiv.org/abs/2307.08691",
+        "local_path":  "_research/downloaded_sources/ai_python/ai45_FlashAttention-2.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai46",
+        "category":  "ai_python",
+        "title":  "RoFormer Rotary Position Embedding",
+        "url":  "https://arxiv.org/abs/2104.09864",
+        "local_path":  "_research/downloaded_sources/ai_python/ai46_RoFormer_Rotary_Position_Embedding.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai47",
+        "category":  "ai_python",
+        "title":  "GLU Variants Improve Transformer",
+        "url":  "https://arxiv.org/abs/2002.05202",
+        "local_path":  "_research/downloaded_sources/ai_python/ai47_GLU_Variants_Improve_Transformer.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai48",
+        "category":  "ai_python",
+        "title":  "minGPT GitHub",
+        "url":  "https://github.com/karpathy/minGPT",
+        "local_path":  "_research/downloaded_sources/ai_python/ai48_minGPT_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai49",
+        "category":  "ai_python",
+        "title":  "nanoGPT GitHub",
+        "url":  "https://github.com/karpathy/nanoGPT",
+        "local_path":  "_research/downloaded_sources/ai_python/ai49_nanoGPT_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai50",
+        "category":  "ai_python",
+        "title":  "llm.c GitHub",
+        "url":  "https://github.com/karpathy/llm.c",
+        "local_path":  "_research/downloaded_sources/ai_python/ai50_llm.c_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai51",
+        "category":  "ai_python",
+        "title":  "Build a Large Language Model From Scratch GitHub",
+        "url":  "https://github.com/rasbt/LLMs-from-scratch",
+        "local_path":  "_research/downloaded_sources/ai_python/ai51_Build_a_Large_Language_Model_From_Scratch_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai52",
+        "category":  "ai_python",
+        "title":  "LitGPT GitHub",
+        "url":  "https://github.com/Lightning-AI/litgpt",
+        "local_path":  "_research/downloaded_sources/ai_python/ai52_LitGPT_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai53",
+        "category":  "ai_python",
+        "title":  "EleutherAI lm-evaluation-harness",
+        "url":  "https://github.com/EleutherAI/lm-evaluation-harness",
+        "local_path":  "_research/downloaded_sources/ai_python/ai53_EleutherAI_lm-evaluation-harness.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai54",
+        "category":  "ai_python",
+        "title":  "The Illustrated Transformer",
+        "url":  "https://jalammar.github.io/illustrated-transformer/",
+        "local_path":  "_research/downloaded_sources/ai_python/ai54_The_Illustrated_Transformer.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai55",
+        "category":  "ai_python",
+        "title":  "The Annotated Transformer",
+        "url":  "https://nlp.seas.harvard.edu/annotated-transformer/",
+        "local_path":  "_research/downloaded_sources/ai_python/ai55_The_Annotated_Transformer.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai56",
+        "category":  "ai_python",
+        "title":  "Open R1 GitHub",
+        "url":  "https://github.com/huggingface/open-r1",
+        "local_path":  "_research/downloaded_sources/ai_python/ai56_Open_R1_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai57",
+        "category":  "ai_python",
+        "title":  "NVIDIA Megatron Bridge DeepSeek V2",
+        "url":  "https://docs.nvidia.com/nemo/megatron-bridge/nightly/models/llm/deepseek-v2.html",
+        "local_path":  "_research/downloaded_sources/ai_python/ai57_NVIDIA_Megatron_Bridge_DeepSeek_V2.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai58",
+        "category":  "ai_python",
+        "title":  "PySide6 Qt for Python",
+        "url":  "https://www.qt.io/qt-for-python",
+        "local_path":  "_research/downloaded_sources/ai_python/ai58_PySide6_Qt_for_Python.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai59",
+        "category":  "ai_python",
+        "title":  "Dear PyGui Docs",
+        "url":  "https://dearpygui.readthedocs.io/",
+        "local_path":  "_research/downloaded_sources/ai_python/ai59_Dear_PyGui_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "ai60",
+        "category":  "ai_python",
+        "title":  "PyQtGraph",
+        "url":  "https://pyqtgraph.com/",
+        "local_path":  "_research/downloaded_sources/ai_python/ai60_PyQtGraph.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se01",
+        "category":  "software_engineering",
+        "title":  "Python Tutorial",
+        "url":  "https://docs.python.org/3/tutorial/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se01_Python_Tutorial.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se02",
+        "category":  "software_engineering",
+        "title":  "Python venv",
+        "url":  "https://docs.python.org/3/library/venv.html",
+        "local_path":  "_research/downloaded_sources/software_engineering/se02_Python_venv.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se03",
+        "category":  "software_engineering",
+        "title":  "Python argparse",
+        "url":  "https://docs.python.org/3/library/argparse.html",
+        "local_path":  "_research/downloaded_sources/software_engineering/se03_Python_argparse.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se04",
+        "category":  "software_engineering",
+        "title":  "Python logging",
+        "url":  "https://docs.python.org/3/library/logging.html",
+        "local_path":  "_research/downloaded_sources/software_engineering/se04_Python_logging.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se05",
+        "category":  "software_engineering",
+        "title":  "Python pathlib",
+        "url":  "https://docs.python.org/3/library/pathlib.html",
+        "local_path":  "_research/downloaded_sources/software_engineering/se05_Python_pathlib.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se06",
+        "category":  "software_engineering",
+        "title":  "Python dataclasses",
+        "url":  "https://docs.python.org/3/library/dataclasses.html",
+        "local_path":  "_research/downloaded_sources/software_engineering/se06_Python_dataclasses.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se07",
+        "category":  "software_engineering",
+        "title":  "Python typing",
+        "url":  "https://docs.python.org/3/library/typing.html",
+        "local_path":  "_research/downloaded_sources/software_engineering/se07_Python_typing.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se08",
+        "category":  "software_engineering",
+        "title":  "PEP 8",
+        "url":  "https://peps.python.org/pep-0008/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se08_PEP_8.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se09",
+        "category":  "software_engineering",
+        "title":  "PEP 257 Docstrings",
+        "url":  "https://peps.python.org/pep-0257/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se09_PEP_257_Docstrings.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se10",
+        "category":  "software_engineering",
+        "title":  "PEP 484 Type Hints",
+        "url":  "https://peps.python.org/pep-0484/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se10_PEP_484_Type_Hints.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se11",
+        "category":  "software_engineering",
+        "title":  "Python Packaging Guide",
+        "url":  "https://packaging.python.org/en/latest/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se11_Python_Packaging_Guide.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se12",
+        "category":  "software_engineering",
+        "title":  "Writing pyproject.toml",
+        "url":  "https://packaging.python.org/en/latest/guides/writing-pyproject-toml/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se12_Writing_pyproject.toml.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se13",
+        "category":  "software_engineering",
+        "title":  "pyproject.toml Specification",
+        "url":  "https://packaging.python.org/specifications/declaring-project-metadata/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se13_pyproject.toml_Specification.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se14",
+        "category":  "software_engineering",
+        "title":  "pip User Guide",
+        "url":  "https://pip.pypa.io/en/stable/user_guide/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se14_pip_User_Guide.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se15",
+        "category":  "software_engineering",
+        "title":  "uv Docs",
+        "url":  "https://docs.astral.sh/uv/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se15_uv_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se16",
+        "category":  "software_engineering",
+        "title":  "pytest Getting Started",
+        "url":  "https://docs.pytest.org/en/stable/getting-started.html",
+        "local_path":  "_research/downloaded_sources/software_engineering/se16_pytest_Getting_Started.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se17",
+        "category":  "software_engineering",
+        "title":  "pytest Fixtures",
+        "url":  "https://docs.pytest.org/en/stable/how-to/fixtures.html",
+        "local_path":  "_research/downloaded_sources/software_engineering/se17_pytest_Fixtures.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se18",
+        "category":  "software_engineering",
+        "title":  "coverage.py",
+        "url":  "https://coverage.readthedocs.io/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se18_coverage.py.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se19",
+        "category":  "software_engineering",
+        "title":  "Ruff Docs",
+        "url":  "https://docs.astral.sh/ruff/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se19_Ruff_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se20",
+        "category":  "software_engineering",
+        "title":  "Ruff GitHub",
+        "url":  "https://github.com/astral-sh/ruff",
+        "local_path":  "_research/downloaded_sources/software_engineering/se20_Ruff_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se21",
+        "category":  "software_engineering",
+        "title":  "mypy Docs",
+        "url":  "https://mypy.readthedocs.io/en/stable/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se21_mypy_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se22",
+        "category":  "software_engineering",
+        "title":  "Pyright Docs",
+        "url":  "https://microsoft.github.io/pyright/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se22_Pyright_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se23",
+        "category":  "software_engineering",
+        "title":  "pre-commit Docs",
+        "url":  "https://pre-commit.com/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se23_pre-commit_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se24",
+        "category":  "software_engineering",
+        "title":  "Black Docs",
+        "url":  "https://black.readthedocs.io/en/stable/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se24_Black_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se25",
+        "category":  "software_engineering",
+        "title":  "isort Docs",
+        "url":  "https://pycqa.github.io/isort/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se25_isort_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se26",
+        "category":  "software_engineering",
+        "title":  "Git Book",
+        "url":  "https://git-scm.com/book/en/v2",
+        "local_path":  "_research/downloaded_sources/software_engineering/se26_Git_Book.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se27",
+        "category":  "software_engineering",
+        "title":  "Git Branching",
+        "url":  "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell",
+        "local_path":  "_research/downloaded_sources/software_engineering/se27_Git_Branching.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se28",
+        "category":  "software_engineering",
+        "title":  "GitHub Actions Python",
+        "url":  "https://docs.github.com/en/actions/how-tos/use-cases-and-examples/building-and-testing/building-and-testing-python",
+        "local_path":  "_research/downloaded_sources/software_engineering/se28_GitHub_Actions_Python.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se29",
+        "category":  "software_engineering",
+        "title":  "GitHub Actions Workflow Syntax",
+        "url":  "https://docs.github.com/en/actions/writing-workflows/workflow-syntax-for-github-actions",
+        "local_path":  "_research/downloaded_sources/software_engineering/se29_GitHub_Actions_Workflow_Syntax.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se30",
+        "category":  "software_engineering",
+        "title":  "GitHub gitignore Python",
+        "url":  "https://github.com/github/gitignore/blob/main/Python.gitignore",
+        "local_path":  "_research/downloaded_sources/software_engineering/se30_GitHub_gitignore_Python.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se31",
+        "category":  "software_engineering",
+        "title":  "Conventional Commits",
+        "url":  "https://www.conventionalcommits.org/en/v1.0.0/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se31_Conventional_Commits.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se32",
+        "category":  "software_engineering",
+        "title":  "Semantic Versioning",
+        "url":  "https://semver.org/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se32_Semantic_Versioning.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se33",
+        "category":  "software_engineering",
+        "title":  "Keep a Changelog",
+        "url":  "https://keepachangelog.com/en/1.1.0/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se33_Keep_a_Changelog.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se34",
+        "category":  "software_engineering",
+        "title":  "The Twelve-Factor App",
+        "url":  "https://12factor.net/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se34_The_Twelve-Factor_App.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se35",
+        "category":  "software_engineering",
+        "title":  "OWASP Top 10",
+        "url":  "https://owasp.org/www-project-top-ten/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se35_OWASP_Top_10.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se36",
+        "category":  "software_engineering",
+        "title":  "pip-audit",
+        "url":  "https://github.com/pypa/pip-audit",
+        "local_path":  "_research/downloaded_sources/software_engineering/se36_pip-audit.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se37",
+        "category":  "software_engineering",
+        "title":  "Python Secrets",
+        "url":  "https://docs.python.org/3/library/secrets.html",
+        "local_path":  "_research/downloaded_sources/software_engineering/se37_Python_Secrets.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se38",
+        "category":  "software_engineering",
+        "title":  "Sphinx Docs",
+        "url":  "https://www.sphinx-doc.org/en/master/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se38_Sphinx_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se39",
+        "category":  "software_engineering",
+        "title":  "MkDocs",
+        "url":  "https://www.mkdocs.org/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se39_MkDocs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se40",
+        "category":  "software_engineering",
+        "title":  "Material for MkDocs",
+        "url":  "https://squidfunk.github.io/mkdocs-material/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se40_Material_for_MkDocs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se41",
+        "category":  "software_engineering",
+        "title":  "Pydantic Docs",
+        "url":  "https://docs.pydantic.dev/latest/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se41_Pydantic_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se42",
+        "category":  "software_engineering",
+        "title":  "Typer Docs",
+        "url":  "https://typer.tiangolo.com/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se42_Typer_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se43",
+        "category":  "software_engineering",
+        "title":  "Rich Docs",
+        "url":  "https://rich.readthedocs.io/en/stable/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se43_Rich_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se44",
+        "category":  "software_engineering",
+        "title":  "Hydra Docs",
+        "url":  "https://hydra.cc/docs/intro/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se44_Hydra_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se45",
+        "category":  "software_engineering",
+        "title":  "OmegaConf Docs",
+        "url":  "https://omegaconf.readthedocs.io/en/latest/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se45_OmegaConf_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se46",
+        "category":  "software_engineering",
+        "title":  "MLflow Docs",
+        "url":  "https://mlflow.org/docs/latest/index.html",
+        "local_path":  "_research/downloaded_sources/software_engineering/se46_MLflow_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se47",
+        "category":  "software_engineering",
+        "title":  "DVC Docs",
+        "url":  "https://dvc.org/doc",
+        "local_path":  "_research/downloaded_sources/software_engineering/se47_DVC_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se48",
+        "category":  "software_engineering",
+        "title":  "Docker Python Guide",
+        "url":  "https://docs.docker.com/guides/python/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se48_Docker_Python_Guide.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se49",
+        "category":  "software_engineering",
+        "title":  "Dockerfile Reference",
+        "url":  "https://docs.docker.com/reference/dockerfile/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se49_Dockerfile_Reference.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "se50",
+        "category":  "software_engineering",
+        "title":  "Python Developer Guide",
+        "url":  "https://devguide.python.org/",
+        "local_path":  "_research/downloaded_sources/software_engineering/se50_Python_Developer_Guide.html",
+        "status":  "downloaded",
+        "error":  ""
+    }
+]

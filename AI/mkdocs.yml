@@ -1,0 +1,81 @@
+site_name: Aion Local AI
+site_description: Lokale KI-Entwicklung, Quellenarbeit und Betriebsdokumentation fuer Aion.
+docs_dir: docs
+site_dir: docs/_build/mkdocs-site
+use_directory_urls: false
+strict: true
+
+theme:
+  name: material
+  language: de
+  font: false
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.code.select
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+    - scheme: slate
+      primary: indigo
+      accent: teal
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Start: index.md
+  - Projekt:
+      - README: README.md
+      - Roadmap: ROADMAP.md
+      - Langkontext und Multimodal: LANGKONTEXT_MULTIMODAL_ROADMAP.md
+      - Entscheidungen: ENTSCHEIDUNGEN.md
+      - Qualitaetsregeln: QUALITAETSREGELN.md
+  - Bedienung:
+      - Befehle: BEFEHLE.md
+      - GUI PySide6 Qt: GUI_PYSIDE6_QT.md
+      - Trainingsdaten: TRAININGSDATEN_GUIDE.md
+      - Trainingssteuerung und Limits: TRAINING_STEUERUNG_UND_LIMITS.md
+      - Modellverwaltung: MODELLVERWALTUNG.md
+  - Modell und Training:
+      - MoE Architektur: MOE_ARCHITEKTUR.md
+      - Distributed Training: DISTRIBUTED_TRAINING.md
+      - Fairness und offene Antworten: FAIRNESS_UND_OFFENE_ANTWORTEN.md
+  - Quellen:
+      - Erkenntnisse: QUELLEN_ERKENNTNISSE.md
+      - Arbeitsliste: QUELLEN_ARBEITSLISTE.md
+      - Aufbereitung: QUELLEN_AUFBEREITUNG.md
+      - Iterativer Arbeitszyklus: ITERATIVER_ARBEITSZYKLUS.md
+  - Betrieb:
+      - Aktivitaetslogs: AKTIVITAETS_LOGS.md
+      - OpenVINO: OPENVINO_INFERENCE_TRAINING.md
+      - Lokale Python Runtime: LOKALE_PYTHON_RUNTIME.md
+      - CPU/GPU Verifikation: CPU_GPU_VERIFIKATION.md
+      - Frontend Frameworks: FRONTEND_FRAMEWORKS.md
+  - Hardware:
+      - AMD ROCm GPU: AMD_ROCM_GPU.md
+      - GPU Intel Arc: GPU_INTEL_ARC.md
+      - NPU Python Recherche: NPU_PYTHON_RECHERCHE.md
+      - NVIDIA RTX GPU: NVIDIA_RTX_GPU.md
+      - Python 3.14 CUDA 13: PYTHON314_CUDA13.md

@@ -1,0 +1,29 @@
+minimum_pre_commit_version: "4.6.0"
+default_stages: [pre-commit]
+
+repos:
+  - repo: local
+    hooks:
+      - id: aion-black-format
+        name: black format AI
+        entry: cmd /c AI\\python.bat -m black --config AI\\pyproject.toml --check AI
+        language: system
+        pass_filenames: false
+        files: ^AI/
+      - id: aion-ruff-check
+        name: ruff check AI
+        entry: cmd /c AI\\python.bat -m ruff check AI
+        language: system
+        pass_filenames: false
+        files: ^AI/
+      - id: aion-mypy
+        name: mypy AI
+        entry: cmd /c AI\\python.bat -m mypy --config-file AI\\pyproject.toml AI\\src\\aion
+        language: system
+        pass_filenames: false
+        files: ^AI/(src/aion|pyproject\.toml)
+      - id: aion-conventional-commit
+        name: conventional commit message
+        entry: cmd /c AI\\python.bat -m aion.cli check-commit-message
+        language: system
+        stages: [commit-msg]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Aion Source Iteration"
+  short_description: "Process queued Aion sources"
+  default_prompt: "Use $aion-source-iteration to continue with the next queued Aion source."

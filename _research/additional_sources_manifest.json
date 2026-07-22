@@ -1,0 +1,542 @@
+﻿[
+    {
+        "id":  "lab01",
+        "category":  "google_deepmind",
+        "title":  "Google DeepMind Gemini Technical Report",
+        "url":  "https://deepmind.google/research/publications/gemini-a-family-of-highly-capable-multimodal-models/",
+        "local_path":  "_research/downloaded_sources_extra/google_deepmind/lab01_Google_DeepMind_Gemini_Technical_Report.html",
+        "status":  "failed",
+        "error":  "Der Remoteserver hat einen Fehler zurückgegeben: (404) Nicht gefunden."
+    },
+    {
+        "id":  "lab02",
+        "category":  "google_deepmind",
+        "title":  "Google JAX Documentation",
+        "url":  "https://docs.jax.dev/en/latest/",
+        "local_path":  "_research/downloaded_sources_extra/google_deepmind/lab02_Google_JAX_Documentation.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab03",
+        "category":  "google_deepmind",
+        "title":  "Google Flax Documentation",
+        "url":  "https://flax.readthedocs.io/en/latest/",
+        "local_path":  "_research/downloaded_sources_extra/google_deepmind/lab03_Google_Flax_Documentation.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab04",
+        "category":  "google_deepmind",
+        "title":  "Google MaxText GitHub",
+        "url":  "https://github.com/AI-Hypercomputer/maxtext",
+        "local_path":  "_research/downloaded_sources_extra/google_deepmind/lab04_Google_MaxText_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab05",
+        "category":  "google_deepmind",
+        "title":  "Google Research T5X GitHub",
+        "url":  "https://github.com/google-research/t5x",
+        "local_path":  "_research/downloaded_sources_extra/google_deepmind/lab05_Google_Research_T5X_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab06",
+        "category":  "google_deepmind",
+        "title":  "Google AI Principles",
+        "url":  "https://ai.google/responsibility/principles/",
+        "local_path":  "_research/downloaded_sources_extra/google_deepmind/lab06_Google_AI_Principles.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab07",
+        "category":  "microsoft",
+        "title":  "Microsoft DeepSpeed Docs",
+        "url":  "https://www.deepspeed.ai/",
+        "local_path":  "_research/downloaded_sources_extra/microsoft/lab07_Microsoft_DeepSpeed_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab08",
+        "category":  "microsoft",
+        "title":  "Microsoft DeepSpeed Research",
+        "url":  "https://www.microsoft.com/en-us/research/blog/deepspeed-extreme-scale-model-training-for-everyone/",
+        "local_path":  "_research/downloaded_sources_extra/microsoft/lab08_Microsoft_DeepSpeed_Research.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab09",
+        "category":  "microsoft",
+        "title":  "Microsoft ONNX Runtime GitHub",
+        "url":  "https://github.com/microsoft/onnxruntime",
+        "local_path":  "_research/downloaded_sources_extra/microsoft/lab09_Microsoft_ONNX_Runtime_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab10",
+        "category":  "microsoft",
+        "title":  "ONNX Runtime Training",
+        "url":  "https://onnxruntime.ai/docs/get-started/training-pytorch.html",
+        "local_path":  "_research/downloaded_sources_extra/microsoft/lab10_ONNX_Runtime_Training.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab11",
+        "category":  "microsoft",
+        "title":  "Microsoft Semantic Kernel Docs",
+        "url":  "https://learn.microsoft.com/en-us/semantic-kernel/overview/",
+        "local_path":  "_research/downloaded_sources_extra/microsoft/lab11_Microsoft_Semantic_Kernel_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab12",
+        "category":  "microsoft",
+        "title":  "Microsoft Responsible AI Standard",
+        "url":  "https://www.microsoft.com/en-us/ai/responsible-ai",
+        "local_path":  "_research/downloaded_sources_extra/microsoft/lab12_Microsoft_Responsible_AI_Standard.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab13",
+        "category":  "meta",
+        "title":  "Meta Llama GitHub",
+        "url":  "https://github.com/meta-llama",
+        "local_path":  "_research/downloaded_sources_extra/meta/lab13_Meta_Llama_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab14",
+        "category":  "meta",
+        "title":  "Meta Llama Cookbook",
+        "url":  "https://github.com/meta-llama/llama-cookbook",
+        "local_path":  "_research/downloaded_sources_extra/meta/lab14_Meta_Llama_Cookbook.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab15",
+        "category":  "meta",
+        "title":  "Torchtune Docs",
+        "url":  "https://docs.pytorch.org/torchtune/stable/overview.html",
+        "local_path":  "_research/downloaded_sources_extra/meta/lab15_Torchtune_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab16",
+        "category":  "meta",
+        "title":  "Torchtune GitHub",
+        "url":  "https://github.com/pytorch/torchtune",
+        "local_path":  "_research/downloaded_sources_extra/meta/lab16_Torchtune_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab17",
+        "category":  "meta",
+        "title":  "Meta Fairseq",
+        "url":  "https://ai.meta.com/tools/fairseq/",
+        "local_path":  "_research/downloaded_sources_extra/meta/lab17_Meta_Fairseq.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab18",
+        "category":  "meta",
+        "title":  "PyTorch FSDP Tutorial",
+        "url":  "https://docs.pytorch.org/tutorials/intermediate/FSDP_tutorial.html",
+        "local_path":  "_research/downloaded_sources_extra/meta/lab18_PyTorch_FSDP_Tutorial.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab19",
+        "category":  "anthropic",
+        "title":  "Anthropic Prompt Engineering",
+        "url":  "https://docs.anthropic.com/en/docs/prompt-engineering",
+        "local_path":  "_research/downloaded_sources_extra/anthropic/lab19_Anthropic_Prompt_Engineering.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab20",
+        "category":  "anthropic",
+        "title":  "Anthropic MCP Docs",
+        "url":  "https://docs.anthropic.com/en/docs/mcp",
+        "local_path":  "_research/downloaded_sources_extra/anthropic/lab20_Anthropic_MCP_Docs.html",
+        "status":  "failed",
+        "error":  "Die Anfrage wurde abgebrochen: Die Verbindung wurde unerwartet getrennt.."
+    },
+    {
+        "id":  "lab21",
+        "category":  "anthropic",
+        "title":  "Anthropic Transformer Circuits",
+        "url":  "https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits",
+        "local_path":  "_research/downloaded_sources_extra/anthropic/lab21_Anthropic_Transformer_Circuits.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab22",
+        "category":  "anthropic",
+        "title":  "Anthropic Collective Constitutional AI",
+        "url":  "https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input",
+        "local_path":  "_research/downloaded_sources_extra/anthropic/lab22_Anthropic_Collective_Constitutional_AI.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab23",
+        "category":  "anthropic",
+        "title":  "Anthropic Model Context Protocol Announcement",
+        "url":  "https://www.anthropic.com/news/model-context-protocol",
+        "local_path":  "_research/downloaded_sources_extra/anthropic/lab23_Anthropic_Model_Context_Protocol_Announcement.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab24",
+        "category":  "anthropic",
+        "title":  "Anthropic System Prompt Docs",
+        "url":  "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/system-prompts",
+        "local_path":  "_research/downloaded_sources_extra/anthropic/lab24_Anthropic_System_Prompt_Docs.html",
+        "status":  "failed",
+        "error":  "Der Remoteserver hat einen Fehler zurückgegeben: (308) Permanent Redirect."
+    },
+    {
+        "id":  "lab25",
+        "category":  "mistral",
+        "title":  "Mistral Docs",
+        "url":  "https://docs.mistral.ai/",
+        "local_path":  "_research/downloaded_sources_extra/mistral/lab25_Mistral_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab26",
+        "category":  "mistral",
+        "title":  "Mistral Fine Tuning Docs",
+        "url":  "https://docs.mistral.ai/capabilities/finetuning/text_vision_finetuning/",
+        "local_path":  "_research/downloaded_sources_extra/mistral/lab26_Mistral_Fine_Tuning_Docs.html",
+        "status":  "failed",
+        "error":  "Der Remoteserver hat einen Fehler zurückgegeben: (308) Permanent Redirect."
+    },
+    {
+        "id":  "lab27",
+        "category":  "mistral",
+        "title":  "Mistral Inference GitHub",
+        "url":  "https://github.com/mistralai/mistral-inference",
+        "local_path":  "_research/downloaded_sources_extra/mistral/lab27_Mistral_Inference_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab28",
+        "category":  "mistral",
+        "title":  "Mistral Mixtral of Experts",
+        "url":  "https://mistral.ai/news/mixtral-of-experts",
+        "local_path":  "_research/downloaded_sources_extra/mistral/lab28_Mistral_Mixtral_of_Experts.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab29",
+        "category":  "mistral",
+        "title":  "Mistral Cookbook Fine Tuning",
+        "url":  "https://docs.mistral.ai/resources/cookbooks/mistral-fine_tune-mistral_finetune_api",
+        "local_path":  "_research/downloaded_sources_extra/mistral/lab29_Mistral_Cookbook_Fine_Tuning.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab30",
+        "category":  "mistral",
+        "title":  "Mistral GitHub",
+        "url":  "https://github.com/mistralai",
+        "local_path":  "_research/downloaded_sources_extra/mistral/lab30_Mistral_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab31",
+        "category":  "openai",
+        "title":  "OpenAI Triton",
+        "url":  "https://openai.com/index/triton/",
+        "local_path":  "_research/downloaded_sources_extra/openai/lab31_OpenAI_Triton.html",
+        "status":  "failed",
+        "error":  "Der Remoteserver hat einen Fehler zurückgegeben: (403) Unzulässig."
+    },
+    {
+        "id":  "lab32",
+        "category":  "openai",
+        "title":  "OpenAI Cookbook GitHub",
+        "url":  "https://github.com/openai/openai-cookbook",
+        "local_path":  "_research/downloaded_sources_extra/openai/lab32_OpenAI_Cookbook_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab33",
+        "category":  "openai",
+        "title":  "OpenAI Evals GitHub",
+        "url":  "https://github.com/openai/evals",
+        "local_path":  "_research/downloaded_sources_extra/openai/lab33_OpenAI_Evals_GitHub.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab34",
+        "category":  "openai",
+        "title":  "OpenAI Spinning Up",
+        "url":  "https://spinningup.openai.com/en/latest/",
+        "local_path":  "_research/downloaded_sources_extra/openai/lab34_OpenAI_Spinning_Up.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab35",
+        "category":  "nvidia",
+        "title":  "NVIDIA CUDA GPUs Compute Capability",
+        "url":  "https://developer.nvidia.com/cuda/gpus",
+        "local_path":  "_research/downloaded_sources_extra/nvidia/lab35_NVIDIA_CUDA_GPUs_Compute_Capability.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab36",
+        "category":  "nvidia",
+        "title":  "NVIDIA RTX 5070 Family",
+        "url":  "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/",
+        "local_path":  "_research/downloaded_sources_extra/nvidia/lab36_NVIDIA_RTX_5070_Family.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab37",
+        "category":  "nvidia",
+        "title":  "NVIDIA NVML API",
+        "url":  "https://docs.nvidia.com/deploy/nvml-api/nvml-api-reference.html",
+        "local_path":  "_research/downloaded_sources_extra/nvidia/lab37_NVIDIA_NVML_API.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab38",
+        "category":  "nvidia",
+        "title":  "NVIDIA NCCL Docs",
+        "url":  "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/",
+        "local_path":  "_research/downloaded_sources_extra/nvidia/lab38_NVIDIA_NCCL_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab39",
+        "category":  "nvidia",
+        "title":  "NVIDIA PyTorch Container",
+        "url":  "https://docs.nvidia.com/deeplearning/frameworks/pytorch-release-notes/index.html",
+        "local_path":  "_research/downloaded_sources_extra/nvidia/lab39_NVIDIA_PyTorch_Container.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "lab40",
+        "category":  "nvidia",
+        "title":  "NVIDIA CUDA Installation Windows",
+        "url":  "https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/",
+        "local_path":  "_research/downloaded_sources_extra/nvidia/lab40_NVIDIA_CUDA_Installation_Windows.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "uni01",
+        "category":  "university",
+        "title":  "Stanford CS336 Language Modeling from Scratch",
+        "url":  "https://cs336.stanford.edu/",
+        "local_path":  "_research/downloaded_sources_extra/university/uni01_Stanford_CS336_Language_Modeling_from_Scratch.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "uni02",
+        "category":  "university",
+        "title":  "Stanford CS224N",
+        "url":  "https://web.stanford.edu/class/cs224n/",
+        "local_path":  "_research/downloaded_sources_extra/university/uni02_Stanford_CS224N.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "uni03",
+        "category":  "university",
+        "title":  "MIT 6.S191",
+        "url":  "https://introtodeeplearning.com/",
+        "local_path":  "_research/downloaded_sources_extra/university/uni03_MIT_6.S191.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "uni04",
+        "category":  "university",
+        "title":  "CMU 11-785",
+        "url":  "https://deeplearning.cs.cmu.edu/",
+        "local_path":  "_research/downloaded_sources_extra/university/uni04_CMU_11-785.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "uni05",
+        "category":  "university",
+        "title":  "Berkeley CS285",
+        "url":  "https://rail.eecs.berkeley.edu/deeprlcourse/",
+        "local_path":  "_research/downloaded_sources_extra/university/uni05_Berkeley_CS285.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "uni06",
+        "category":  "university",
+        "title":  "Cornell CS4782",
+        "url":  "https://www.cs.cornell.edu/courses/cs4782/",
+        "local_path":  "_research/downloaded_sources_extra/university/uni06_Cornell_CS4782.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "uni07",
+        "category":  "university",
+        "title":  "Harvard Annotated Transformer",
+        "url":  "https://nlp.seas.harvard.edu/annotated-transformer/",
+        "local_path":  "_research/downloaded_sources_extra/university/uni07_Harvard_Annotated_Transformer.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "uni08",
+        "category":  "university",
+        "title":  "Stanford CS229",
+        "url":  "https://cs229.stanford.edu/",
+        "local_path":  "_research/downloaded_sources_extra/university/uni08_Stanford_CS229.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "fw01",
+        "category":  "frontend_frameworks",
+        "title":  "Dear PyGui Docs",
+        "url":  "https://dearpygui.readthedocs.io/",
+        "local_path":  "_research/downloaded_sources_extra/frontend_frameworks/fw01_Dear_PyGui_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "fw02",
+        "category":  "frontend_frameworks",
+        "title":  "DearPyGui Home",
+        "url":  "https://dearpygui.com/",
+        "local_path":  "_research/downloaded_sources_extra/frontend_frameworks/fw02_DearPyGui_Home.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "fw03",
+        "category":  "frontend_frameworks",
+        "title":  "Qt for Python PySide6",
+        "url":  "https://www.qt.io/qt-for-python",
+        "local_path":  "_research/downloaded_sources_extra/frontend_frameworks/fw03_Qt_for_Python_PySide6.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "fw04",
+        "category":  "frontend_frameworks",
+        "title":  "PySide6 Widgets Docs",
+        "url":  "https://doc.qt.io/qtforpython-6.8/PySide6/QtWidgets/index.html",
+        "local_path":  "_research/downloaded_sources_extra/frontend_frameworks/fw04_PySide6_Widgets_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "fw05",
+        "category":  "frontend_frameworks",
+        "title":  "Streamlit Docs",
+        "url":  "https://docs.streamlit.io/",
+        "local_path":  "_research/downloaded_sources_extra/frontend_frameworks/fw05_Streamlit_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "fw06",
+        "category":  "frontend_frameworks",
+        "title":  "Gradio Docs",
+        "url":  "https://www.gradio.app/docs",
+        "local_path":  "_research/downloaded_sources_extra/frontend_frameworks/fw06_Gradio_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "fw07",
+        "category":  "frontend_frameworks",
+        "title":  "NiceGUI Docs",
+        "url":  "https://nicegui.io/documentation",
+        "local_path":  "_research/downloaded_sources_extra/frontend_frameworks/fw07_NiceGUI_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "fw08",
+        "category":  "frontend_frameworks",
+        "title":  "Textual Docs",
+        "url":  "https://textual.textualize.io/",
+        "local_path":  "_research/downloaded_sources_extra/frontend_frameworks/fw08_Textual_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "fw09",
+        "category":  "frontend_frameworks",
+        "title":  "Flet Docs",
+        "url":  "https://flet.dev/docs/",
+        "local_path":  "_research/downloaded_sources_extra/frontend_frameworks/fw09_Flet_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "fw10",
+        "category":  "frontend_frameworks",
+        "title":  "Dash Docs",
+        "url":  "https://dash.plotly.com/",
+        "local_path":  "_research/downloaded_sources_extra/frontend_frameworks/fw10_Dash_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "fw11",
+        "category":  "frontend_frameworks",
+        "title":  "Panel Docs",
+        "url":  "https://panel.holoviz.org/",
+        "local_path":  "_research/downloaded_sources_extra/frontend_frameworks/fw11_Panel_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "fw12",
+        "category":  "frontend_frameworks",
+        "title":  "Taipy Docs",
+        "url":  "https://docs.taipy.io/en/latest/",
+        "local_path":  "_research/downloaded_sources_extra/frontend_frameworks/fw12_Taipy_Docs.html",
+        "status":  "downloaded",
+        "error":  ""
+    }
+]

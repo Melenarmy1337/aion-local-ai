@@ -1,0 +1,92 @@
+﻿[
+    {
+        "id":  "qt01",
+        "category":  "pyside6_qt",
+        "title":  "Qt for Python",
+        "url":  "https://www.qt.io/qt-for-python",
+        "local_path":  "_research/pyside6_qt_sources/qt01_Qt_for_Python.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "qt02",
+        "category":  "pyside6_qt",
+        "title":  "PySide6 QMainWindow",
+        "url":  "https://doc.qt.io/qtforpython-6/PySide6/QtWidgets/QMainWindow.html",
+        "local_path":  "_research/pyside6_qt_sources/qt02_PySide6_QMainWindow.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "qt03",
+        "category":  "pyside6_qt",
+        "title":  "PySide6 QProcess",
+        "url":  "https://doc.qt.io/qtforpython-6/PySide6/QtCore/QProcess.html",
+        "local_path":  "_research/pyside6_qt_sources/qt03_PySide6_QProcess.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "qt04",
+        "category":  "pyside6_qt",
+        "title":  "PySide6 QFileDialog",
+        "url":  "https://doc.qt.io/qtforpython-6/PySide6/QtWidgets/QFileDialog.html",
+        "local_path":  "_research/pyside6_qt_sources/qt04_PySide6_QFileDialog.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "qt05",
+        "category":  "pyside6_qt",
+        "title":  "PySide6 QThread",
+        "url":  "https://doc.qt.io/qtforpython-6/PySide6/QtCore/QThread.html",
+        "local_path":  "_research/pyside6_qt_sources/qt05_PySide6_QThread.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "qt06",
+        "category":  "pyside6_qt",
+        "title":  "Qt for Python Signals and Slots",
+        "url":  "https://wiki.qt.io/Qt_for_Python_Signals_and_Slots",
+        "local_path":  "_research/pyside6_qt_sources/qt06_Qt_for_Python_Signals_and_Slots.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "qt07",
+        "category":  "pyside6_qt",
+        "title":  "PySide6 QComboBox",
+        "url":  "https://doc.qt.io/qtforpython-6/PySide6/QtWidgets/QComboBox.html",
+        "local_path":  "_research/pyside6_qt_sources/qt07_PySide6_QComboBox.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "qt08",
+        "category":  "pyside6_qt",
+        "title":  "PySide6 QTextEdit",
+        "url":  "https://doc.qt.io/qtforpython-6/PySide6/QtWidgets/QTextEdit.html",
+        "local_path":  "_research/pyside6_qt_sources/qt08_PySide6_QTextEdit.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "qt09",
+        "category":  "pyside6_qt",
+        "title":  "PySide6 QTabWidget",
+        "url":  "https://doc.qt.io/qtforpython-6/PySide6/QtWidgets/QTabWidget.html",
+        "local_path":  "_research/pyside6_qt_sources/qt09_PySide6_QTabWidget.html",
+        "status":  "downloaded",
+        "error":  ""
+    },
+    {
+        "id":  "qt10",
+        "category":  "pyside6_qt",
+        "title":  "PySide6 Layout Management",
+        "url":  "https://doc.qt.io/qtforpython-6/tutorials/basictutorial/uifiles.html",
+        "local_path":  "_research/pyside6_qt_sources/qt10_PySide6_Layout_Management.html",
+        "status":  "downloaded",
+        "error":  ""
+    }
+]

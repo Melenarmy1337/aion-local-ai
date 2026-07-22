@@ -1,0 +1,3 @@
+Kuenstliche Intelligenz lernt aus Beispielen. Ein kleines Sprachmodell sagt immer das naechste Token voraus.
+Wenn das Modell gute Daten, eine passende Architektur und genug Training bekommt, werden seine Texte Schritt fuer Schritt besser.
+Dieses Beispiel ist klein, damit Tests und erste Trainingslaeufe schnell starten koennen.

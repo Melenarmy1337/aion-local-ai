@@ -1,0 +1,4 @@
+interface:
+  display_name: "Aion Runtime Checks"
+  short_description: "Verify Aion runtime and checks"
+  default_prompt: "Use $aion-runtime-checks to verify the Aion local runtime and project checks."

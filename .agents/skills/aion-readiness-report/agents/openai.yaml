@@ -1,0 +1,4 @@
+interface:
+  display_name: "Aion Readiness Report"
+  short_description: "Add source-backed reports"
+  default_prompt: "Use $aion-readiness-report to turn this source into an Aion readiness report."

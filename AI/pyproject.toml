@@ -1,0 +1,159 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aion-local-ai"
+version = "0.1.0"
+description = "Lokales KI-Lernprojekt: Mini-LLM mit CPU/GPU-Training, Prompting und GPU-bewusster GUI."
+readme = "README.md"
+requires-python = ">=3.14"
+keywords = ["local-ai", "llm", "moe", "pytorch", "openvino"]
+dependencies = [
+  "torch>=2.3",
+  "tokenizers>=0.19",
+  "datasets>=2.19",
+  "safetensors>=0.4",
+  "psutil>=6.0",
+  "rich>=13.7",
+  "PySide6>=6.8",
+  "pyqtgraph>=0.14",
+  "pydantic>=2.12",
+  "omegaconf>=2.3",
+  "typer>=0.12",
+  "pypdf>=5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "black>=26.3.1",
+  "coverage[toml]>=7.14",
+  "pytest>=8.2",
+  "ruff>=0.15",
+  "mypy>=2.1",
+  "pre-commit>=4.6",
+  "pip-audit>=2.10",
+]
+docs = [
+  "sphinx>=9.1",
+  "mkdocs>=1.5.3",
+  "mkdocs-material>=9.6",
+]
+cuda = [
+  "nvidia-ml-py>=12.535",
+]
+accelerate = [
+  "accelerate>=1.0",
+]
+openvino = [
+  "openvino>=2025.0",
+]
+openvino-training = [
+  "openvino>=2025.0",
+  "nncf>=2.18",
+]
+onnxruntime = [
+  "onnxruntime>=1.20",
+  "onnx>=1.16",
+]
+onnxruntime-training = [
+  "torch-ort",
+]
+semantic-kernel = [
+  "semantic-kernel>=1.0",
+]
+bitsandbytes = [
+  "bitsandbytes>=0.49",
+]
+tensorboard = [
+  "tensorboard>=2.18",
+]
+tracking = [
+  "mlflow>=3.0",
+]
+data-versioning = [
+  "dvc>=3.0",
+]
+
+[dependency-groups]
+dev = [
+  "black>=26.3.1",
+  "coverage[toml]>=7.14",
+  "pytest>=8.2",
+  "ruff>=0.15",
+  "mypy>=2.1",
+  "pre-commit>=4.6",
+  "pip-audit>=2.10",
+]
+docs = [
+  "sphinx>=9.1",
+  "mkdocs>=1.5.3",
+  "mkdocs-material>=9.6",
+]
+
+[project.scripts]
+aion = "aion.cli:main"
+aion-typer = "aion.typer_cli:main"
+
+[project.gui-scripts]
+aion-gui = "aion.gui:run_gui"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["aion"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"
+
+[tool.black]
+line-length = 100
+target-version = ["py314"]
+extend-exclude = '''
+/(
+  \.runtime
+| \.tmp
+| \.pytest_cache
+| \.mypy_cache
+| \.ruff_cache
+| build
+| dist
+| data
+| logs
+| models
+)/
+'''
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+python_files = ["test_*.py", "*_test.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+
+[tool.coverage.run]
+branch = true
+source = ["aion"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+
+[tool.mypy]
+python_version = "3.14"
+files = ["src/aion"]
+warn_unused_configs = true
+ignore_missing_imports = true
+warn_return_any = true
+warn_redundant_casts = true
+warn_unused_ignores = true
